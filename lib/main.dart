@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'lib/Screen/product_list_screen.dart';
+import '../Screen/product_list_screen.dart';
 
 void main() {
   runApp(const MyApp());

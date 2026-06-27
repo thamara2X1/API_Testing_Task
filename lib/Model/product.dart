@@ -6,7 +6,7 @@ class Products{
   final double price;
   final double rating;
   final String thumbnail;
-}
+
 
 Products({
     required this.id,
@@ -29,3 +29,4 @@ Products({
       thumbnail: json['thumbnail'],
     );
   }
+}

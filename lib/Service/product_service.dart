@@ -1,6 +1,6 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
-import 'lib/Model/product.dart';
+import 'Model/product.dart';
 
 class ApiService{
   static Future<List<Products>> fetchProducts() async {

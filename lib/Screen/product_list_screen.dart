@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'lib/Model/product.dart';
-import 'lib/Service/product_service.dart';
+import 'Model/product.dart';
+import 'Service/product_service.dart';
 
 class ProductListScreen extends StatefulWidget {
   const ProductListScreen(super.key);
